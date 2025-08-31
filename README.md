@@ -1,55 +1,65 @@
-Data Science Enthusiast
-----
-I'm Abhishek Vishwakarma, pursuing a B.E. in Artificial Intelligence and Data Science at New Horizon Institute of Technology and Management and currently working as an AI Intern at Eklavya.me. I specialize in using technologies like LangChain, Crewa AI, Streamlit, and AWS to build intelligent agents. My projects include Leaf Disease Detection, FoodVision, and Real Estate Price Prediction. I'm passionate about data science and aim to solve real-world problems through innovative solutions.
+# Hi, I'm Abhishek Vishwakarma 👋
 
-* 🌍  I'm based in Mumbai
-* 🖥️  See my portfolio at [MyProtfolio](http://abhishekv.vercel.app/)
-* ✉️  You can contact me at [iamabhishekvishwakarma7@gmail.com](mailto:iamabhishekvishwakarma7@gmail.com)
-* 🚀  I'm currently working on [InstaNews](https://instanews-urtk.onrender.com/)
-* 🧠  I'm learning Langchain, crewAI, ReFlex, AWS
-* 🤝  I'm open to collaborating on Projects
-* ⚡  I enjoy watching anime for relaxation and inspiration.
+### GenAI Engineer
+
+I am a GenAI Engineer specializing in building intelligent agents and applications with Python. My passion lies in solving real-world problems by leveraging technologies like LangChain, CrewAI, and Large Language Models.
+
+* 🚀 I love turning complex problems into simple, elegant AI solutions.
+* 🌍 Based in Mumbai, India.
+* ⚡ Fun fact: I enjoy watching anime for relaxation and inspiration.
+
 ---
-### aboutme.py
-```python
-class AbhishekVishwakarma:
-    def __init__(self):
-        self.username = 'Abhi-vish'
-        self.full_name = 'Abhishek Vishwakarma'
-        self.roles = ['Data Scientist', 'AI Engineer', 'Machine Learning Enthusiast']
-        self.education = {
-            'Bachelors': 'Artificial Intelligence and Data Science',
-            'Institute': 'New Horizon Institute of Technology and Management'
-        }
-        self.skills = {
-            'Programming Languages': ['Python', 'C'],
-            'Frameworks': ['Flask', 'Django', 'FastAPI', 'Streamlit','ReFlex','LangChain','CrewAI'],
-            'Machine Learning': ['Scikit-learn', 'PyTorch'],
-            'Deep Learning': ['PyTorch'],
-            'NLP': ['NLTK', 'SpaCy', 'Transformers'],
-            'Web Development': ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
-            'Databases': ['MySQL', 'PostgreSQL', 'MongoDB'],
-            'Tools': ['Git', 'GitHub', 'Jupyter', 'Colab', 'Kaggle']
-        }
-        self.projects = {
-            'AnimeVision': 'https://github.com/Abhi-vish/Animevision.git',
-            'Leaf Disease Detection': 'https://github.com/Abhi-vish/Leaf-Disease-Detection',
-            'Portfolio': 'https://abhishekv.vercel.app/'
-        }
-        self.contact_info = {
-            'LinkedIn': 'https://www.linkedin.com/in/Abhi-vish/',
-            'Email': 'iamabhishekvishwakarma7@gmail.com'
-        }
-        self.location = 'India'
-        self.languages = {
-            'Hindi': 'Native',
-            'English': 'Fluent'
-        }
 
-    def __str__(self):
-        return self.full_name
+### 📬 Connect with Me
 
-if __name__ == '__main__':
-    me = AbhishekVishwakarma()
-    print(str(me))
-```
+<p align="left">
+  <a href="http://abhishekv.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/Abhi-vish/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:iamabhishekvishwakarma7@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
+---
+
+### 🛠️ My Tech Stack
+
+**AI & Machine Learning:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/LangChain-00866A?style=for-the-badge" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-8A2BE2?style=for-the-badge" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/CrewAI-2563EB?style=for-the-badge" alt="CrewAI"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD700?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers"/>
+</p>
+
+**Vector Databases:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Pinecone-3B79D3?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone"/>
+  <img src="https://img.shields.io/badge/Chroma-5B3A9E?style=for-the-badge&logo=chroma&logoColor=white" alt="Chroma"/>
+  <img src="https://img.shields.io/badge/Qdrant-AC1F35?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
+</p>
+
+**Web Frameworks & Databases:**
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+</p>
+
+**Tools & Platforms:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</p>
