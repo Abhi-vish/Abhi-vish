@@ -1,4 +1,4 @@
-# Hi, I'm Abhishek Vishwakarma 👋
+# Hi, I'm Abhishek Vishwakarma
 
 ### AI/ML Engineer
 
